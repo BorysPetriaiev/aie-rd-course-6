@@ -1,0 +1,32 @@
+{
+  "summary": "Аналіз та план на Tech Sync для мікросервісів",
+  "tasks": [
+    {
+      "owner": "Сергій",
+      "task": "Реалізувати JWT RS256 + JWKS endpoint",
+      "deadline": null
+    },
+    {
+      "owner": "Богдан",
+      "task": "Рефакторинг payment-service",
+      "deadline": "19 травня"
+    },
+    {
+      "owner": "Катерина",
+      "task": "Апгрейдити Kubernetes до 1.30",
+      "deadline": "24 травня (maintenance вікно)"
+    },
+    {
+      "owner": "Богдан",
+      "task": " Dodати трейсинг до всіх нових сервісів за допомогою OpenTelemetry",
+      "deadline": "31 травня"
+    }
+  ],
+  "decisions": [
+    "JWT RS256 + JWKS endpoint - обов'язково",
+    "Кubernetes апгрейд до 1.30 - maintenance вікно 24 травня",
+    "Перехід на OpenTelemetry - рішення прийнято",
+    "Мікросервіси payment розділяють на order-service + billing-service",
+    "Всі нові endpoint-и повинні мати rate limiting (100 req/min)"
+  ]
+}

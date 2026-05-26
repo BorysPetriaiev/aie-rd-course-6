@@ -1,1 +1,0 @@
-# aie-rd-course-6

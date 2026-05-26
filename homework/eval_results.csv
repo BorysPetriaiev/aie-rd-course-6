@@ -1,0 +1,7 @@
+Dataset,Provider,JSON Valid,Tasks Found,Hallucinations,Input Tokens,Output Tokens,Total Tokens,Cost USD,Latency sec
+simple,ollama,✅,3,?,204,106,310,$0.000000,6.33s
+simple,openai,✅,3,?,407,201,608,$0.000182,4.07s
+chaotic,ollama,✅,1,?,299,81,380,$0.000000,5.93s
+chaotic,openai,✅,4,?,530,183,713,$0.000189,3.70s
+technical,ollama,✅,4,?,328,145,473,$0.000000,10.01s
+technical,openai,✅,5,?,627,330,957,$0.000292,5.88s

@@ -1,0 +1,37 @@
+{
+  "summary": "На зустрічі обговорили завдання та рішення щодо міграції, рефакторингу та підвищення безпеки мікросервісів.",
+  "tasks": [
+    {
+      "owner": "Ліна",
+      "task": "Підготувати RFC щодо JWKS endpoint та автоматичної ротації ключів",
+      "deadline": "20 травня"
+    },
+    {
+      "owner": "Богдан",
+      "task": "Завершити рефакторинг payment-service та підготувати PR",
+      "deadline": "19 травня"
+    },
+    {
+      "owner": "Сергій",
+      "task": "Зробити review PR від Богдана",
+      "deadline": "21 травня"
+    },
+    {
+      "owner": "Катерина",
+      "task": "Підготувати migration plan для апгрейду k8s",
+      "deadline": "22 травня"
+    },
+    {
+      "owner": "Богдан",
+      "task": "Додати трейсинг до всіх нових сервісів",
+      "deadline": "31 травня"
+    }
+  ],
+  "decisions": [
+    "JWT RS256 + JWKS endpoint — обов'язково",
+    "Kubernetes апгрейд до 1.30 — maintenance вікно 24 травня",
+    "Перехід на OpenTelemetry — рішення прийнято",
+    "Мікросервіси payment розділяються на order-service + billing-service",
+    "Всі нові endpoint-и повинні мати rate limiting (100 req/min)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "summary": "План на наступний спринт, including new dashboard for analytics",
+  "tasks": [
+    {
+      "owner": "Анна",
+      "task": "Create specification for backend API",
+      "deadline": "13 травня"
+    },
+    {
+      "owner": "Мартин",
+      "task": "Implement REST API for users and data filtering",
+      "deadline": "14 травня"
+    },
+    {
+      "owner": "Іван",
+      "task": "Design and implement frontend UI",
+      "deadline": "16 травня"
+    }
+  ],
+  "decisions": [
+    "Використовуємо React для frontend",
+    "Використовуємо PostgreSQL для бази даних",
+    "Код review обов'язковий перед кожним merge",
+    "Дедлайн всього спринту — 16 травня"
+  ]
+}
